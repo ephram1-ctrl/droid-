@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer smartphone outline -->
+    <path
+        android:pathData="M39,24h30c3.31,0 6,2.69 6,6v48c0,3.31 -2.69,6 -6,6H39c-3.31,0 -6,-2.69 -6,-6V30c0,-3.31 2.69,-6 6,-6z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FF00D2FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Top speaker slot -->
+    <path
+        android:pathData="M48,30h12"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FF63E6FF"
+        android:strokeLineCap="round" />
+    <!-- Abstract layered recovery shield -->
+    <path
+        android:fillColor="#FF0E2947"
+        android:pathData="M54,37l16,7v13c0,10.2 -6.8,19.4 -16,22c-9.2,-2.6 -16,-11.8 -16,-22V44L54,37z"
+        android:strokeWidth="3"
+        android:strokeColor="#FF00D2FF"
+        android:strokeLineJoin="round" />
+    <!-- Inner safe recovery arc / check -->
+    <path
+        android:pathData="M47,57l5,5l10,-10"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FFE0F7FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">DroidRescue</string>
+    <string name="app_tagline">Recover Access. Restore Control.</string>
+    <string name="app_version">Version 1.0</string>
+    <string name="cd_app_logo">DroidRescue shield and device emblem</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_bookmark_add">Save guide to bookmarks</string>
+    <string name="cd_bookmark_remove">Remove guide from bookmarks</string>
+    <string name="cd_share">Share guide</string>
+    <string name="cd_copy_link">Copy official support link</string>
+    <string name="cd_open_external">Open official link in browser</string>
+    <string name="official_link_error">This URL could not be verified as a safe HTTPS link.</string>
+    <string name="no_browser_found">No web browser is available to open this link.</string>
+    <string name="link_copied">Official support link copied to clipboard.</string>
+</resources>

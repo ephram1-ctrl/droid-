@@ -1,0 +1,6 @@
+{
+  "name": "DroidRescue",
+  "description": "Legitimate Android phone recovery assistant with offline recovery guides, device compatibility catalog, phone-to-phone cable reality guide, and complete downloadable Kotlin/Jetpack Compose Android Studio source project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
